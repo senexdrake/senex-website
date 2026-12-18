@@ -6,7 +6,7 @@
   // Check if breakpoint identifier is in the breakpoints map
   @if map.has-key(vars.$breakpoints, $breakpoint) {
     // Apply breakpoint value
-    @media (#{$direction}-width: #{map-get(vars.$breakpoints, $breakpoint)}) {
+    @media (#{$direction}-width: #{map.get(vars.$breakpoints, $breakpoint)}) {
       @content;
     }
   }
