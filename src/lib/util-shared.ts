@@ -9,7 +9,7 @@ export const stripLeadingSlash = (input: string) => {
 }
 export const stripTrailingSlash = (input: string) => input.substring(0, input.length - (input.endsWith('/') ? 1 : 0) )
 
-export const resolveLink = async (link: string): Promise<string> => {
+export const resolveLink = async (link: string, debug: boolean = false): Promise<string> => {
     console.log('Resolving link:', link)
     const response = await useFetch(link, {
         method: 'GET',
@@ -17,7 +17,8 @@ export const resolveLink = async (link: string): Promise<string> => {
         keepalive: false
     })
     if (response.status >= 400) {
-        console.warn('Failed to resolve link:', link, response.status, response)
+        console.warn('Failed to resolve link:', link, response.status)
+        if (debug) console.debug('Response:', response)
     }
     const locationHeader = response.headers.get('Location')
     if (locationHeader) {
