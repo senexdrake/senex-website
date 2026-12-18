@@ -1,4 +1,4 @@
-import type {ImageSrc} from "./model/types";
+import type {ImageSrc} from "#lib/model/types.d.ts";
 
 export const imgMaxWidth = 3500
 

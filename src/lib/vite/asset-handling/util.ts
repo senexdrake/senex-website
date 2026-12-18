@@ -1,10 +1,10 @@
 import crypto from "crypto";
-import type {ImageAuthor} from "../../model/types";
-import {defaultImageType} from "./config.ts";
-import type {ImageRaw} from "./types";
-import {chalk} from "../../util.ts";
+import type {ImageAuthor} from "#lib/model/types.d.ts";
+import {defaultImageType} from "#lib/vite/asset-handling/config.ts";
+import type {ImageRaw} from "#lib/vite/asset-handling/types.d.ts";
+import {chalk} from "#lib/util.ts";
 
-export {clearPath, addTrailingSlash, chalk, formatBytes, pathExists} from "../../util.ts";
+export {clearPath, addTrailingSlash, chalk, formatBytes, pathExists} from "#lib/util.ts";
 
 export function timeout(duration: number): Promise<void> {
     return new Promise(resolve => setTimeout(() => resolve(), duration))

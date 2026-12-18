@@ -1,13 +1,13 @@
 import adapter from '@sveltejs/adapter-static';
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
-import { appVersion } from "./helpers.js";
+import { appVersion } from "#helpers";
 import { sveltekit } from '@sveltejs/kit/vite';
 import Icons from 'unplugin-icons/vite'
 import { defineConfig } from 'vite';
-import {siteMeta} from "./src/lib/vite/vite-site-meta.ts";
-import {appInfo} from "./src/lib/vite/vite-app-info.ts";
-import {versionEnvironmentName, libIconDir} from "./src/config.js"
-import {assetHandler} from "./src/lib/vite/vite-external-asset-handler.ts";
+import {siteMeta} from "#lib/vite/vite-site-meta.ts";
+import {appInfo} from "#lib/vite/vite-app-info.ts";
+import {versionEnvironmentName, libIconDir} from "#config"
+import {assetHandler} from "#lib/vite/vite-external-asset-handler.ts";
 import {FileSystemIconLoader} from "unplugin-icons/loaders";
 
 const version = await appVersion(versionEnvironmentName);

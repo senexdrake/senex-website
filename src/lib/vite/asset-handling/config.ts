@@ -1,5 +1,5 @@
-import {addTrailingSlash} from "./util.ts";
-import type {ProcessingRule} from "./types";
+import {addTrailingSlash} from "#lib/vite/asset-handling/util.ts";
+import type {ProcessingRule} from "#lib/vite/asset-handling/types.d.ts";
 
 export const debug = false
 export const defaultImageType = 'webp'

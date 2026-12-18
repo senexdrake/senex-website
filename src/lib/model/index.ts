@@ -1,6 +1,6 @@
 import iconMetaRaw from "#lib/data/gallery/icons.json"
 import profileBannerRaw from "#lib/data/gallery/profileBanner.json"
-import type {IconExport, IconMeta, ProfileBannerExport} from "./types";
+import type {IconExport, IconMeta, ProfileBannerExport} from "#lib/model/types.d.ts";
 
 const iconsSortFunction = (a: IconExport, b: IconExport) => {
     const lengthDiff = a.name.length - b.name.length

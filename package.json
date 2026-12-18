@@ -49,7 +49,9 @@
 		"@parcel/watcher@2.6.0": true
 	},
 	"imports": {
+		"#helpers": "./helpers.js",
 		"#config": "./src/config.js",
-		"#lib/*": "./src/lib/*"
+		"#lib/*": "./src/lib/*",
+		"#routes/*": "./src/routes/*"
 	}
 }

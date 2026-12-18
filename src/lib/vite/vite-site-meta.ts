@@ -1,12 +1,12 @@
 import type {Plugin, ResolvedConfig} from "vite";
-import type {IconExport, IconMeta} from "../model/types";
+import type {IconExport, IconMeta} from "#lib/model/types.d.ts";
 import type {DisplayModeType, ImageResource, WebAppManifest} from "web-app-manifest";
 import {readFile, writeFile} from "fs/promises";
 import path from "path";
 import xml from "xmlbuilder2"
-import { imageMetaDir, defaultTitle, defaultDescription, galleryAssetBaseUrl, pwaThemeColor, pwaBackgroundColor, libAssetDir } from "../../config.js"
-import {mimeFromIcon, stripTrailingSlash} from "../util-shared.ts";
-import {publicUrl} from "../../../helpers.js"
+import { imageMetaDir, defaultTitle, defaultDescription, galleryAssetBaseUrl, pwaThemeColor, pwaBackgroundColor, libAssetDir } from "#config"
+import {mimeFromIcon, stripTrailingSlash} from "#lib/util-shared.ts";
+import {publicUrl} from "#helpers"
 
 interface SiteMap {
     urlSet: Array<{

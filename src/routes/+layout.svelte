@@ -1,13 +1,13 @@
 <script lang="ts">
 	import '#lib/styles/styles.scss'
-	import Header from './Header.svelte'
-	import MetaData from "./MetaData.svelte"
+	import Header from '#routes/Header.svelte'
+	import MetaData from "#routes/MetaData.svelte"
 	import type {Snippet} from "svelte";
 	import {page} from "$app/state"
 	import {resolve} from "$app/paths"
 	import {appVersion, buildDate} from "#lib/app-info.ts"
 	import {repoUrl, linkToRepo, showBuildDate} from "#config"
-	import CardFooter from "./CardFooter.svelte";
+	import CardFooter from "#routes/CardFooter.svelte";
 
 	let { children }: {
 		children?: Snippet

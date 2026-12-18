@@ -8,7 +8,7 @@ import {
     PngOptions, TiffOptions,
     WebpOptions
 } from "sharp";
-import {ImageAuthor} from "../../model/types";
+import {ImageAuthor} from "#lib/model/types.d.ts";
 
 export interface ProcessingRule {
     maxDimension: number,

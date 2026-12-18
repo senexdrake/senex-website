@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Links from "./Links.svelte"
+	import Links from "#routes/Links.svelte"
 	import { page } from '$app/state';
 	import {profileBanner} from "#lib/model/index.ts"
 	import type {ImageAuthor, ImageSrc, ProfileBannerExport} from "#lib/model/types.d.ts"

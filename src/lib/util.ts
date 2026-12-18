@@ -1,10 +1,10 @@
 import type {PathLike} from "fs";
 import {access, mkdir, rm} from "fs/promises";
-import {appVersion as appVersionImpl} from "../../helpers.js"
+import {appVersion as appVersionImpl} from "#helpers"
 import {Chalk} from "chalk";
-import { toErrorWithCode } from "./util-shared.ts"
+import { toErrorWithCode } from "#lib/util-shared.ts"
 
-export { addTrailingSlash, toErrorWithCode } from "./util-shared.ts"
+export { addTrailingSlash, toErrorWithCode } from "#lib/util-shared.ts"
 
 export async function ensurePathExists(path: PathLike, recursive = true) {
     if (!await pathExists(path)) await mkdir(path, { recursive: recursive })
